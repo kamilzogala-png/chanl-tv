@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ChanlTv" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="colorAccent">#FFE600</item>
+        <item name="android:colorAccent">#FFE600</item>
+    </style>
+    <color name="accent">#FFE600</color>
+    <color name="panel">#E6121520</color>
+    <color name="panel_row_focus">#FF2E3450</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7.0 predates several current root CAs (e.g. Let's Encrypt ISRG Root X1),
+     so the app ships them in addition to the system store. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/ca_isrg_root_x1" />
+            <certificates src="@raw/ca_isrg_root_x2" />
+            <certificates src="@raw/ca_gts_root_r1" />
+            <certificates src="@raw/ca_gts_root_r3" />
+            <certificates src="@raw/ca_gts_root_r4" />
+            <certificates src="@raw/ca_amazon_root_ca_1" />
+            <certificates src="@raw/ca_digicert_global_root_g2" />
+            <certificates src="@raw/ca_usertrust_rsa_certification_authority" />
+            <certificates src="@raw/ca_sectigo_public_server_authentication_root_r46" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
